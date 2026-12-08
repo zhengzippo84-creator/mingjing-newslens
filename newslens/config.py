@@ -6,7 +6,7 @@ from typing import Any, Dict, List
 
 APP_NAME = "明镜"
 APP_SUBTITLE = "NEWS INTELLIGENCE"
-APP_VERSION = "1.3.0"
+APP_VERSION = "1.3.1"
 DEFAULT_PORT = 8899
 
 # Ordered navigation tree.  The front-end renders this as the left rail.

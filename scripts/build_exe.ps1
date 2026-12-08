@@ -12,6 +12,7 @@ try {
     & $python -m pip install --disable-pip-version-check pyinstaller lxml pystray pillow
     $web = Join-Path $root "web"
     & $python -m PyInstaller --noconfirm --clean --onefile --windowed --name "明镜" `
+        --icon (Join-Path $root "assets\icon.ico") `
         --add-data "$web;web" --collect-all lxml --collect-all pystray `
         --hidden-import pystray._win32 --hidden-import PIL.Image --paths "$root" `
         --distpath "$root\dist" --workpath "$root\build" --specpath "$root\build" `

@@ -34,6 +34,7 @@ jobs:
           $web = Join-Path $env:GITHUB_WORKSPACE "web"
           python -m PyInstaller --noconfirm --clean --onefile --windowed `
             --name "明镜" `
+            --icon assets/icon.ico `
             --add-data "$web;web" `
             --collect-all lxml `
             --collect-all pystray `

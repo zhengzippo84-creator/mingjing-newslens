@@ -8,6 +8,8 @@
 ![Release](https://img.shields.io/badge/build-Windows%20portable-blue)
 ![Tests](https://img.shields.io/badge/tests-offline%20unittest-green)
 
+<p align="center"><img src="assets/icon-512.png" width="180" alt="NewsLens icon"></p>
+
 ![明镜 NewsLens](docs/screenshot.png)
 
 ![地域筛选与政治社会分类](docs/regions.png)
