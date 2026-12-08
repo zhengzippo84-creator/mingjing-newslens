@@ -49,17 +49,17 @@ jobs:
           Copy-Item README.md release/明镜-便携版/
           Copy-Item docs/使用说明.txt release/明镜-便携版/
           Copy-Item docs/*.png release/明镜-便携版/
-          Compress-Archive -Path release/明镜-便携版 -DestinationPath release/明镜-便携版-Windows.zip
+          Compress-Archive -Path release/明镜-便携版 -DestinationPath release/NewsLens-Windows.zip
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
           name: mingjing-portable-windows
-          path: release/明镜-便携版-Windows.zip
+          path: release/NewsLens-Windows.zip
 
       - name: Attach to GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          files: release/明镜-便携版-Windows.zip
+          files: release/NewsLens-Windows.zip
           generate_release_notes: true
         if: startsWith(github.ref, 'refs/tags/')
