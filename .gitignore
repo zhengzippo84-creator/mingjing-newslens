@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.spec
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# runtime data
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/logs/
+data/ui-*.png
+
+# generated build outputs
+build/
+dist/
+release/
+明镜.exe
+明镜-便携版/
+明镜-便携版-Windows.zip
+明镜-便携版-Windows.zip.sha256
+
+# local editors
+.DS_Store
